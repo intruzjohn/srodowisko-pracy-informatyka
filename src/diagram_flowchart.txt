@@ -1,0 +1,11 @@
+[Start]
+   ↓
+[Podaj URL] → [Walidacja adresu]
+   ↓
+[Moduł analizy]
+   ↙       ↓       ↘
+[Sprawdź HTTPS] [Test XSS] [Test SQL Injection]
+   ↓
+[Generuj raport]
+   ↓
+[Zapis wyników → Koniec]

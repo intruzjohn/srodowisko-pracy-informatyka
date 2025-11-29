@@ -1,0 +1,4 @@
+Projekt dotyczy narzędzia SecureScan – lekkiego skanera bezpieczeństwa dla aplikacji webowych. 
+Analizuje adresy URL pod kątem typowych podatności (SQL Injection, XSS, brak HTTPS, słabe nagłówki). 
+Odbiorcami są administratorzy i developerzy, którzy chcą szybko sprawdzić podstawowe aspekty bezpieczeństwa bez instalacji ciężkich frameworków. 
+Funkcje: analiza URL, raport ryzyka, rekomendacje naprawy.

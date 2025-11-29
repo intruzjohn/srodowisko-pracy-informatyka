@@ -1,0 +1,18 @@
+Inspiracje:
+- OWASP Top 10
+- Minimalistyczne CLI narzędzia
+- Automatyzacja testów bezpieczeństwa
+
+Elementy projektu:
+- Parser URL
+- Moduł testów podatności
+- Generator raportów w formacie TXT/JSON
+
+Wstępne dane wejściowe:
+- Lista podatności: XSS, SQL Injection, brak HTTPS, brak nagłówków CSP
+- Funkcje: Skanuj URL, Generuj raport, Eksportuj wyniki
+
+Źródła pomysłu:
+- Własne doświadczenia z testami penetracyjnymi
+- OWASP dokumentacja
+- Potrzeba szybkiego narzędzia dla developerów
