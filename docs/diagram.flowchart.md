@@ -1,3 +1,4 @@
+```mermaid
 flowchart TD
     A[Start] --> B[Podaj URL]
     B --> C[Walidacja adresu]
@@ -10,3 +11,4 @@ flowchart TD
     G --> H
     H --> I[Zapis wyników]
     I --> J[Koniec]
+```
